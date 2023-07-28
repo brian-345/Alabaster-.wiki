@@ -1,5 +1,6 @@
 ASSIGNMENT 1
 PROJECT TITLE: CAR PARKING WEBSITE
+
 Car parking website is an online application that will be accessible through the web via web browsers where clients or drives can visit and book for a parking space online at the comfort of their cars. The website will provide the drivers with knowledge to where their is free space in the city for easier parking and the charges you will incur.
 
 This Website is meant to help solve this specific problem of drivers struggling to look for a place to park manually which can be very difficult since most of the times the parking are always full.
